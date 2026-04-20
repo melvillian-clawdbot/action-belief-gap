@@ -1,0 +1,132 @@
+.claimsList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.claimCard {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: border-color 0.2s;
+}
+
+.claimCard:hover { border-color: var(--border-hover); }
+.claimCard.open { border-color: rgba(129, 140, 248, 0.3); }
+
+.claimHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 1.25rem 1.5rem;
+  text-align: left;
+  gap: 1rem;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.claimHeader:hover {
+  background: rgba(255,255,255,0.02);
+}
+
+.claimLeft {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  flex: 1;
+  min-width: 0;
+}
+
+.claimNum {
+  font-size: 1.5rem;
+  font-weight: 900;
+  color: var(--border-hover);
+  line-height: 1;
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+  min-width: 2.2rem;
+}
+
+.claimCard.open .claimNum {
+  color: var(--primary);
+}
+
+.claimInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.claimTitle {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.25rem;
+}
+
+.claimSummary {
+  font-size: 0.83rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.claimRight {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-shrink: 0;
+}
+
+.chevron {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  width: 1rem;
+  text-align: center;
+}
+
+.claimBody {
+  padding: 0 1.5rem 1.5rem 1.5rem;
+  border-top: 1px solid var(--border);
+  animation: slideDown 0.2s ease;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.evidenceLabel {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin: 1rem 0 0.75rem;
+}
+
+.evidenceList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.evidenceList li {
+  display: flex;
+  gap: 0.65rem;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
+.evidenceBullet {
+  color: var(--primary);
+  font-size: 0.5rem;
+  flex-shrink: 0;
+  margin-top: 0.45em;
+}
+
+@media (max-width: 600px) {
+  .claimRight { flex-direction: column; align-items: flex-end; }
+}

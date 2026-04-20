@@ -1,0 +1,175 @@
+.viewToggle {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.viewBtn {
+  padding: 0.5rem 1.1rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  transition: all 0.15s;
+}
+
+.viewBtn:hover {
+  color: var(--text-primary);
+  border-color: var(--border-hover);
+}
+
+.viewBtnActiveAmber {
+  background: var(--secondary-dim) !important;
+  color: var(--secondary) !important;
+  border-color: rgba(245, 158, 11, 0.3) !important;
+}
+
+.viewBtnActiveDanger {
+  background: var(--danger-dim) !important;
+  color: var(--danger) !important;
+  border-color: rgba(248, 113, 113, 0.3) !important;
+}
+
+.twoCol {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+@media (max-width: 800px) {
+  .twoCol { grid-template-columns: 1fr; }
+}
+
+.subHeader {
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.subHeader h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-top: 0.25rem;
+}
+
+.subHeader p {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.limitationsList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.limitationCard {
+  display: flex;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  align-items: flex-start;
+  transition: border-color 0.15s;
+}
+
+.limitationCard:hover { border-color: rgba(245, 158, 11, 0.3); }
+
+.limitIcon { font-size: 1rem; flex-shrink: 0; margin-top: 0.1em; }
+
+.limitTitle {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--secondary);
+  margin-bottom: 0.3rem;
+}
+
+.limitationCard p {
+  font-size: 0.83rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
+.critiquesList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.critiqueCard {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  transition: border-color 0.15s;
+}
+
+.critiqueCard:hover { border-color: var(--border-hover); }
+
+.critiqueHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0.85rem 1rem;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.15s;
+  gap: 0.75rem;
+}
+
+.critiqueHeader:hover { background: rgba(255,255,255,0.02); }
+
+.critiqueLeft {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex: 1;
+  min-width: 0;
+}
+
+.critiqueDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.critiqueTitle {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.critiqueRight {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.critiqueChev {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+}
+
+.critiqueBody {
+  padding: 0.85rem 1rem;
+  font-size: 0.83rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  border-top: 1px solid var(--border);
+  animation: slideDown 0.15s ease;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
